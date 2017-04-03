@@ -3,7 +3,7 @@ It takes a little longer to correct things in print. Here is a list of errors. Y
 * On page 57, the dependency matrix ought to have a dot in the cell connecting Eric Clapton and Dave Grohl. Thanks, Ross Kaminsky.
 ![](https://bookofbadchoices.com/errata/page57.png)
 
-* On pages 69 and 70, the frequencies assigned to "s" and "l" ought to be switched for the following trees to be correct. Thanks, Ross Kaminsky.
+* On pages 69 and 70, the frequencies assigned to "s" and "l" ought to be switched for the trees on the subsequent pages to be correct. Thanks, Ross Kaminsky.
 
 ![](https://bookofbadchoices.com/errata/page69.png)
 ![](https://bookofbadchoices.com/errata/page70.png)
