@@ -1,5 +1,7 @@
 It takes a little longer to correct things in print. Here is a list of errors. You're welcome to edit this page, file issues or email me if you spot anything that you feel is a mistake.
 
+* __April 27, 2017__: On page 43, Charlie Magna is said to have forgotten his hat, yet is shown wearing a hat. Fix the text to say he only forgot his sunblock. Thanks, David Laine.
+
 * __April 2, 2017__: On page 57, the dependency matrix ought to have a dot in the cell connecting Eric Clapton and Dave Grohl. Thanks, Ross Kaminsky.
 ![](https://bookofbadchoices.com/errata/page57.png?buster)
 
