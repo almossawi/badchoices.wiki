@@ -1,5 +1,10 @@
 It takes a little longer to correct things in print. Here is a list of errors. You're welcome to edit this page, file issues or email me if you spot anything that you feel is a mistake.
 
+* __June 20, 2017__: On page 43, Charlie Magna is said to be sweating due to the heat. In Cape Town. In July. Change _July_ to _February_. A reader writes
+
+> Being from South Africa I just needed to point out the following re Chapter 5's first paragraph and the postman story where it is mentioned that it is 45 °C in Cape Town in July and "sun block" being required etc. Assuming that this is the one and only Cape Town being referred to, i.e. in South Africa, which is in the Southern hemisphere I would just like to point out that in July it is cold and most probably raining, July being in the middle of our winter (summer is from Dec-Feb and Feb would be the hottest month in CT, not July)... #justsaying #justincasenoonehaspickedthisupyet 
+
+
 * __April 27, 2017__: On page 43, Charlie Magna is said to have forgotten his hat, yet is shown wearing a hat. Fix the text to say he only forgot his sunblock. Thanks, David Laine.
 
 * __April 2, 2017__: On page 57, the dependency matrix ought to have a dot in the cell connecting Eric Clapton and Dave Grohl. Thanks, Ross Kaminsky.
