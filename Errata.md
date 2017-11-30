@@ -1,4 +1,13 @@
-It takes a little longer to correct things in print. Here is a list of errors. You're welcome to edit this page, file issues or email me if you spot anything that you feel is a mistake.
+It takes a little longer to correct things in print. Here is a list of errors and suggestions. You're welcome to edit this page, file issues or email me if you spot anything that you feel is a mistake.
+
+* __October 1, 2017__: On page 43, The mention of the degrees in both C and F seems superfluous seeing as the value is arbitrary and the precision has no bearing on the problem.
+
+* __October 1, 2017__: In chapter 1, a plurality of readers appear to think that the character's name isn't funny. On reflection, yeah, maybe it isn't. Change _Margie Wana_ to _Morwenna_. Similarly, in chapter 5, change _Charlie Magna_ to _Charlie_.
+
+```
+Margie Wana ↦ Morwenna
+Charlie Magna ↦ Charlie
+```
 
 * __June 20, 2017__: On page 43, Charlie Magna is said to be sweating due to the heat. In Cape Town. In July. Change _July_ to _February_. A reader writes
 
