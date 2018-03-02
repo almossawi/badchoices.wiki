@@ -1,3 +1,5 @@
+_The errors below have all been fixed in the paperback edition released on February 8, 2018 by John Murray in the UK and British Commonwealth countries._
+
 It takes a little longer to correct things in print. Here is a list of errors and suggestions. You're welcome to edit this page, file issues or email me if you spot anything that you feel is a mistake.
 
 * __October 1, 2017__: On page 43, The mention of the degrees in both C and F seems superfluous seeing as the value is arbitrary and the precision has no bearing on the problem.
